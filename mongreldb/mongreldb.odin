@@ -20,7 +20,7 @@
 package mongreldb
 
 // VERSION is the client library version (aligned with the MongrelDB train).
-VERSION :: "0.70.0"
+VERSION :: "0.70.1"
 
 import "core:fmt"
 import "core:mem"
